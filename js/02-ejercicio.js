@@ -37,10 +37,51 @@ console.log("Ciudades ingresadas:", ciudades);
 
 //Mostrar la longitud del arreglo.
 
-document.writeln("En el arreglo tiene: " + ciudades.length + " ciudad/es");
+document.writeln(`<p>El arreglo tiene <b>${ciudades.length}</b> elementos.</p>`);
 
 //Mostrar en el documento web los ítems de las posiciones primera, tercera y última.
 
-document.writeln("En la primer pocision se encuentra: " + ciudades[0]);
-document.writeln("En la tercer pocision se encuentra: " + ciudades [2]);
-document.writeln("En la quinta pocision se encuentra:" + ciudades [4]);
+
+if(ciudades.length > 0){
+document.writeln("<ul>");
+document.writeln(`<li>Primera posición: ${ciudades[0]}</li>`);
+document.writeln(`<li>Tercera posición: ${ciudades[2]}</li>`);
+document.writeln(`<li>Ultima posición: ${ciudades[ciudades.length -1]}</li>`);
+document.writeln("</ul>");
+}
+
+//Escribe por pantalla el elemento que ocupa la segunda posición.
+
+document.writeln("Tercera posición: " + ciudades[1]);
+
+
+
+
+
+//Añade en última posición la ciudad de París.
+
+ciudades.push("Paris");
+
+
+//Mostrar en el documento web los ítems de las posiciones primera, tercera y última.
+
+
+if(ciudades.length > 0){
+document.writeln("<ul>");
+document.writeln(`<li>Primera posición: ${ciudades[0]}</li>`);
+document.writeln(`<li>Tercera posición: ${ciudades[2]}</li>`);
+document.writeln(`<li>Ultima posición: ${ciudades[ciudades.length -1]}</li>`);
+document.writeln("</ul>");
+}
+
+//Sustituye el elemento que ocupa la segunda posición por la ciudad de 'Barcelona'.
+ciudades[1] = 'Barcelona';
+console.log("Ciudades ingresadas:", ciudades);
+
+document.writeln("<ul>");
+for (let i = 0; i <= ciudades.length; i++){
+
+document.writeln(`<li>Posición ${i + 1}: ${ciudades[i]}</li>`);
+
+}
+document.writeln("</ul>");
